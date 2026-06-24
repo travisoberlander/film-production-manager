@@ -1,0 +1,21 @@
+# Local Python venv for file generation (rebuild via ./setup.sh)
+.venv/
+__pycache__/
+*.pyc
+
+# Your real, private operator bio (copy from operator-bio.example.md)
+operator-bio.md
+
+# Your real client profiles — keep these private.
+# Only the TEMPLATE and the fictional example are tracked.
+client-profiles/*
+!client-profiles/TEMPLATE.md
+!client-profiles/example-client.md
+
+# Generated output documents
+outputs/
+*.docx
+*.xlsx
+
+# OS noise
+.DS_Store
